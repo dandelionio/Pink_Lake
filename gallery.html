@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея - Розовое озеро</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Розовое Озеро</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="gallery.html" class="active">Галерея</a></li>
+                <li><a href="visit.html">Как посетить</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Галерея</h1>
+            <p>Фотографии уникального Розового озера в разное время года</p>
+        </div>
+    </header>
+
+    <!-- Основное содержание -->
+    <main class="container">
+        <section class="content-section">
+            <div class="gallery-intro">
+                <h2>Розовое озеро в фотографиях</h2>
+                <p>Розовое озеро меняет свой внешний вид в зависимости от времени суток, погоды и сезона. Здесь представлены фотографии, демонстрирующие всю красоту этого уникального природного объекта.</p>
+            </div>
+            
+            <!-- Галерея -->
+            <div class="gallery-container">
+                <div class="gallery-filter">
+                    <button class="filter-btn active" data-filter="all">Все фото</button>
+                    <button class="filter-btn" data-filter="summer">Лето</button>
+                    <button class="filter-btn" data-filter="aerial">С высоты</button>
+                    <button class="filter-btn" data-filter="sunset">Закат</button>
+                    <button class="filter-btn" data-filter="people">Люди на озере</button>
+                </div>
+                
+                <div class="gallery-grid">
+                    <!-- Фото 1 -->
+                    <div class="gallery-item" data-category="summer">
+                        <img src="summer.jpg" alt="Розовое озеро летом">
+                        <div class="gallery-overlay">
+                            <h3>Летний день</h3>
+                            <p>Насыщенный розовый цвет в жаркий летний день</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 2 -->
+                    <div class="gallery-item" data-category="aerial">
+                        <img src="up.jpg" alt="Розовое озеро с высоты">
+                        <div class="gallery-overlay">
+                            <h3>Вид с высоты</h3>
+                            <p>Аэрофотосъёмка розового озера</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 3 -->
+                    <div class="gallery-item" data-category="sunset">
+                        <img src="animals.jpg" alt="Закат на розовом озере">
+                        <div class="gallery-overlay">
+                            <h3>Животные</h3>
+                            <p>Разнообразная фауна и флора вокруг водоёма</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 4 -->
+                    <div class="gallery-item" data-category="people">
+                        <img src="tour.jpg" alt="Люди на розовом озере">
+                        <div class="gallery-overlay">
+                            <h3>Фотосъемка</h3>
+                            <p>Живописные локации для ваших фото</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 5 -->
+                    <div class="gallery-item" data-category="summer">
+                        <img src="crystal.jpg" alt="Соль на берегу">
+                        <div class="gallery-overlay">
+                            <h3>Соляные кристаллы</h3>
+                            <p>Соль на берегу розового озера</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 6 -->
+                    <div class="gallery-item" data-category="aerial">
+                        <img src="salt.jpg" alt="Аэросъёмка">
+                        <div class="gallery-overlay">
+                            <h3>С высоты птичьего полёта</h3>
+                            <p>Контраст розовой воды и белой соли</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 7 -->
+                    <div class="gallery-item" data-category="sunset">
+                        <img src="sunset.jpg" alt="Вечер на озере">
+                        <div class="gallery-overlay">
+                            <h3>Вечерняя атмосфера</h3>
+                            <p>Тихий вечер на берегу розового озера</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Фото 8 -->
+                    <div class="gallery-item" data-category="people">
+                        <img src="dirty.jpg" alt="Целебная грязь">
+                        <div class="gallery-overlay">
+                            <h3>Грязи</h3>
+                            <p>Грязи на озере обладают целебными свойтвами</p>
+                        </div>
+
+                    <!-- Фото 9 -->
+                    <div class="gallery-item" data-category="people">
+                        <img src="dirty.jpg" alt="Целебная грязь">
+                        <div class="gallery-overlay">
+                            <h3>Грязи</h3>
+                            <p>Грязи на озере обладают целебными свойтвами</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Видео -->
+            <div class="video-section">
+                <h2>Видео о Розовом озере</h2>
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <iframe src="https://rutube.ru/video/7e094912e972825a0392913d0d1ab2ee/" title="Розовое озеро видео" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <p>Видео-экскурсия по Розовому озеру</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Розовое озеро</h3>
+                    <p>Уникальный природный объект Херсонской области, привлекающий туристов со всей России и мира.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="visit.html">Как посетить</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Херсонская область, на севере Арабатской Стрелки, восточнее залива Сиваш.</p>
+                    <p><i class="fas fa-envelope"></i> pinklake@yandex.ru</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-ok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Розовое озеро Херсонской области. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

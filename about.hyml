@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Об озере - Розовое озеро</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Розовое Озеро</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html" class="active">Об озере</a></li>
+                <li><a href="gallery.html">Галерея</a></li>
+                <li><a href="visit.html">Как посетить</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Заголовок страницы -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Об озере</h1>
+            <p>Всё о уникальном Розовом озере Херсонской области</p>
+        </div>
+    </header>
+
+    <!-- Основное содержание -->
+    <main class="container">
+        <section class="content-section">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Что такое Розовое озеро?</h2>
+                    <p>Розовое озеро (также известное как Лемурийское озеро или Геническое розовое озеро) — это уникальный водоём в Херсонской области Украины, расположенный неподалёку от села Григорьевка. Озеро образовалось на месте бывшего карьера по добыче соли и сегодня является одним из самых необычных природных объектов Украины.</p>
+                    
+                    <p>Главная особенность озера — его необычный розовый цвет, который особенно ярко проявляется в жаркие летние месяцы. Цвет воды меняется от нежно-розового до насыщенно-красного в зависимости от времени суток, температуры и освещения.</p>
+                    
+                    <h3>Почему вода розовая?</h3>
+                    <p>Розовый цвет воде придают микроскопические водоросли вида <strong>Dunaliella salina</strong>. Эти водоросли вырабатывают бета-каротин (пигмент, который также содержится в моркови) в качестве защиты от интенсивного солнечного света и высокой солёности воды.</p>
+                    
+                    <p>Чем жарче погода и выше концентрация соли, тем активнее размножаются эти водоросли и тем насыщеннее становится розовый цвет воды. Именно поэтому наиболее яркий цвет наблюдается в июле и августе.</p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1593693399778-dbb969c6e901?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Розовое озеро с высоты">
+                </div>
+            </div>
+            
+            <div class="facts-section">
+                <h2>Факты о Розовом озере</h2>
+                <div class="facts-grid">
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Высокая солёность</h3>
+                        <p>Солёность воды достигает 300 г/л, что почти в 10 раз выше, чем в Чёрном море</p>
+                    </div>
+                    
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h3>Площадь</h3>
+                        <p>Озеро занимает площадь около 150 гектаров</p>
+                    </div>
+                    
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-temperature-high"></i>
+                        </div>
+                        <h3>Температура воды</h3>
+                        <p>Летом вода может прогреваться до 30-35°C</p>
+                    </div>
+                    
+                    <div class="fact-card">
+                        <div class="fact-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Лечебные свойства</h3>
+                        <p>Вода и грязи озера полезны при кожных заболеваниях и проблемах с суставами</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="history-section">
+                <h2>История озера</h2>
+                <p>Розовое озеро имеет относительно молодую историю. Оно образовалось на месте бывшего карьера по добыче соли, который был затоплен подземными водами. Со временем в водоёме установилась уникальная экосистема, и он приобрёл свои необычные свойства.</p>
+                
+                <p>В последние годы озеро стало популярным туристическим объектом. Ежегодно его посещают тысячи туристов, желающих увидеть уникальный розовый водоём и испытать на себе его целебные свойства.</p>
+                
+                <p>В 2020 году озеро получило статус объекта природно-заповедного фонда местного значения, что способствует его сохранению для будущих поколений.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Розовое озеро</h3>
+                    <p>Уникальный природный объект Херсонской области, привлекающий туристов со всей Украины и мира.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Быстрые ссылки</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="gallery.html">Галерея</a></li>
+                        <li><a href="visit.html">Как посетить</a></li>
+                        <li><a href="contact.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Контакты</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Херсонская область, на севере Арабатской Стрелки, восточнее залива Сиваш.</p>
+                    <p><i class="fas fa-envelope"></i> pinklake@yandex.ru</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-ok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Розовое озеро Херсонской области. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
